@@ -18,4 +18,5 @@ Checking out the project:
 * The interviews project should be selected, click finish 
 
 You should now have a Maven & Java project in your workspace called interview
+
 The project description is under /src/main/resources within the project root
