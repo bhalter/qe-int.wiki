@@ -2,7 +2,7 @@ To use this project you will need the following:
 
 * Eclipse
 * Maven
-* Java 7
+* Java 8
 * EGit plugin for Eclipse
 
 Checking out the project:
